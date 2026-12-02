@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início | BABYDOG</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+
+    <div class="pagina">
+
+        <aside class="menu-lateral">
+            <div class="logo-area">
+                <div class="logo-icon">🐶</div>
+                <div>
+                    <h2>BABYDOG</h2>
+                    <span>Clínica Veterinária</span>
+                </div>
+            </div>
+
+            <nav class="menu-links">
+                <a href="inicio.html" class="ativo">
+                    <span>🏠</span> Início
+                </a>
+
+                <a href="tutores.html">
+                    <span>👤</span> Tutores
+                </a>
+
+                <a href="pets.html">
+                    <span>🐾</span> Pets
+                </a>
+
+                <a href="agendamentos.html">
+                    <span>📅</span> Agendamentos
+                </a>
+            </nav>
+
+            <div class="menu-rodape">
+                <button type="button" id="botaoSair" class="botao-sair">
+                    ↪ Sair da conta
+                </button>
+            </div>
+        </aside>
+
+        <main class="conteudo-principal">
+
+            <header class="topo-pagina">
+                <div>
+                    <h1>Início</h1>
+                    <p>Bem-vindo ao sistema BABYDOG!</p>
+                </div>
+
+                <div class="usuario-topo">
+                    <div class="usuario-avatar">🐶</div>
+                    <div>
+                        <strong id="nomeUsuario">Usuário</strong>
+                        <span>Administrador</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="boas-vindas">
+                <div>
+                    <span class="boas-vindas-tag">SISTEMA BABYDOG</span>
+                    <h2>Olá, seja bem-vindo! 🐾</h2>
+                    <p>
+                        Gerencie os tutores, os pets e os agendamentos
+                        da clínica em um só lugar.
+                    </p>
+                </div>
+
+                <div class="boas-vindas-imagem">🐕</div>
+            </section>
+
+            <section class="secao-resumo">
+                <div class="titulo-secao">
+                    <div>
+                        <h2>Resumo geral</h2>
+                        <p>Acompanhe as informações da clínica.</p>
+                    </div>
+                </div>
+
+                <div class="resumo-cards">
+
+                    <div class="card-resumo">
+                        <div class="card-resumo-icone azul">👤</div>
+                        <div>
+                            <span>Total de tutores</span>
+                            <h3 id="totalTutores">0</h3>
+                        </div>
+                    </div>
+
+                    <div class="card-resumo">
+                        <div class="card-resumo-icone laranja">🐾</div>
+                        <div>
+                            <span>Total de pets</span>
+                            <h3 id="totalPets">0</h3>
+                        </div>
+                    </div>
+
+                    <div class="card-resumo">
+                        <div class="card-resumo-icone amarelo">📅</div>
+                        <div>
+                            <span>Agendamentos</span>
+                            <h3 id="totalAgendamentos">0</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="secao-atalhos">
+                <div class="titulo-secao">
+                    <div>
+                        <h2>Acesso rápido</h2>
+                        <p>Escolha o que deseja fazer.</p>
+                    </div>
+                </div>
+
+                <div class="atalhos-grid">
+
+                    <a href="tutores.html" class="atalho-card">
+                        <div class="atalho-icone azul">👤</div>
+                        <div>
+                            <h3>Cadastrar tutor</h3>
+                            <p>Cadastre e consulte os responsáveis pelos pets.</p>
+                        </div>
+                        <span class="atalho-seta">→</span>
+                    </a>
+
+                    <a href="pets.html" class="atalho-card">
+                        <div class="atalho-icone laranja">🐶</div>
+                        <div>
+                            <h3>Cadastrar pet</h3>
+                            <p>Registre os animais e seus respectivos tutores.</p>
+                        </div>
+                        <span class="atalho-seta">→</span>
+                    </a>
+
+                    <a href="agendamentos.html" class="atalho-card">
+                        <div class="atalho-icone amarelo">📅</div>
+                        <div>
+                            <h3>Novo agendamento</h3>
+                            <p>Organize consultas e acompanhe os horários.</p>
+                        </div>
+                        <span class="atalho-seta">→</span>
+                    </a>
+
+                </div>
+            </section>
+
+            <section class="secao-agendamentos">
+                <div class="titulo-secao">
+                    <div>
+                        <h2>Próximos agendamentos</h2>
+                        <p>Confira os atendimentos cadastrados.</p>
+                    </div>
+
+                    <a href="agendamentos.html" class="link-ver-todos">
+                        Ver todos →
+                    </a>
+                </div>
+
+                <div id="listaProximosAgendamentos" class="lista-agendamentos">
+                    <p class="mensagem-vazia">
+                        Carregando agendamentos...
+                    </p>
+                </div>
+            </section>
+
+            <footer class="rodape-pagina">
+                <p>© 2026 BABYDOG - Clínica Veterinária</p>
+                <span>Feito com carinho 🐾</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="js/inicio.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BABYDOG | Agendamentos</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <aside class="menu-lateral">
+        <div class="logo-area">
+            <div class="logo-icone">🐶</div>
+            <div>
+                <h2>BABYDOG</h2>
+                <span>Clínica veterinária</span>
+            </div>
+        </div>
+
+        <nav class="menu-links">
+            <a href="inicio.html"><span>⌂</span> Início</a>
+            <a href="tutores.html"><span>♙</span> Tutores</a>
+            <a href="pets.html"><span>🐾</span> Pets</a>
+            <a href="agendamentos.html" class="ativo"><span>▣</span> Agendamentos</a>
+        </nav>
+
+        <div class="menu-rodape">
+            <button id="botaoSair" class="botao-sair">↪ Sair da conta</button>
+        </div>
+    </aside>
+
+    <main class="conteudo-principal">
+        <header class="topo-pagina">
+            <div>
+                <span class="texto-pequeno">GERENCIAMENTO</span>
+                <h1>Agendamentos</h1>
+            </div>
+            <div class="usuario-topo">
+                <div class="avatar-usuario">🐶</div>
+                <div>
+                    <strong id="nomeUsuario">Usuário</strong>
+                    <span>Administrador</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="pagina-intro">
+            <div>
+                <h2>Agenda da clínica</h2>
+                <p>Organize as consultas e acompanhe os atendimentos.</p>
+            </div>
+            <div class="intro-emoji">📅</div>
+        </section>
+
+        <section class="painel-formulario">
+            <div class="titulo-secao">
+                <div>
+                    <h2 id="tituloFormularioAgendamento">Novo agendamento</h2>
+                    <p>Preencha os dados para marcar uma consulta.</p>
+                </div>
+            </div>
+
+            <form id="formAgendamento">
+                <input type="hidden" id="idAgendamento">
+
+                <div class="form-grid">
+                    <div class="campo campo-completo">
+                        <label for="idPetAgendamento">Pet *</label>
+                        <select id="idPetAgendamento" required>
+                            <option value="">Selecione o pet</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="dataHora">Data e horário *</label>
+                        <input type="datetime-local" id="dataHora" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="motivo">Motivo da consulta *</label>
+                        <input type="text" id="motivo" required placeholder="Ex.: Consulta de rotina">
+                    </div>
+
+                    <div class="campo">
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option value="Agendado">Agendado</option>
+                            <option value="Confirmado">Confirmado</option>
+                            <option value="Concluído">Concluído</option>
+                            <option value="Cancelado">Cancelado</option>
+                        </select>
+                    </div>
+
+                    <div class="campo campo-completo">
+                        <label for="observacoesAgendamento">Observações</label>
+                        <textarea id="observacoesAgendamento" rows="3" placeholder="Observações adicionais"></textarea>
+                    </div>
+                </div>
+
+                <p id="mensagemAgendamento" class="mensagem"></p>
+
+                <div class="acoes-formulario">
+                    <button type="button" id="cancelarEdicaoAgendamento" class="botao-secundario" hidden>Cancelar</button>
+                    <button type="submit" class="botao-principal" id="botaoSalvarAgendamento">Salvar agendamento</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="painel-listagem">
+            <div class="titulo-secao">
+                <div>
+                    <h2>Consultas cadastradas</h2>
+                    <p>Visualize os agendamentos da clínica.</p>
+                </div>
+                <span class="contador" id="contadorAgendamentos">0 consultas</span>
+            </div>
+
+            <div class="filtros-agendamento">
+                <div class="campo">
+                    <label for="filtroMes">Filtrar por mês</label>
+                    <input type="month" id="filtroMes">
+                </div>
+
+                <div class="campo">
+                    <label for="buscaAgendamento">Pesquisar</label>
+                    <input type="search" id="buscaAgendamento" placeholder="Pet, tutor ou motivo...">
+                </div>
+            </div>
+
+            <div class="tabela-responsiva">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data e horário</th>
+                            <th>Pet</th>
+                            <th>Tutor</th>
+                            <th>Motivo</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listaAgendamentos">
+                        <tr><td colspan="6">Carregando agendamentos...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/agendamentos.js"></script>
+</body>
+</html>

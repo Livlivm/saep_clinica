@@ -1,0 +1,150 @@
+
+.login-body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #EAF3F8, #F8FAF7);
+}
+
+.login-container {
+    width: 100%;
+    max-width: 950px;
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(54, 95, 120, 0.13);
+}
+
+.login-ilustracao {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, #6E9BB5, #4A7D9C);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 45px;
+    text-align: center;
+    color: white;
+}
+
+.logo-circulo {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    display: grid;
+    place-items: center;
+    margin-bottom: 22px;
+    border: 2px solid rgba(255,255,255,0.35);
+}
+
+.logo-circulo span {
+    font-size: 65px;
+}
+
+.login-ilustracao h1 {
+    font-size: 38px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.login-ilustracao p {
+    max-width: 280px;
+    line-height: 1.7;
+    font-size: 14px;
+    color: #F0F7FA;
+}
+
+.login-detalhe {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.09);
+}
+
+.detalhe-um {
+    width: 220px;
+    height: 220px;
+    top: -90px;
+    left: -80px;
+}
+
+.detalhe-dois {
+    width: 180px;
+    height: 180px;
+    bottom: -70px;
+    right: -50px;
+}
+
+.login-formulario {
+    padding: 65px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.texto-pequeno {
+    color: var(--laranja);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.login-titulo h2 {
+    color: var(--azul-escuro);
+    font-size: 29px;
+    margin: 12px 0 8px;
+}
+
+.login-titulo p {
+    color: var(--cinza);
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.login-formulario .botao-principal {
+    width: 100%;
+    margin-top: 8px;
+    padding: 15px;
+}
+
+.login-rodape {
+    color: #A0ADB5;
+    font-size: 10px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+@media (max-width: 700px) {
+    .login-container {
+        grid-template-columns: 1fr;
+        max-width: 430px;
+    }
+
+    .login-ilustracao {
+        min-height: 230px;
+        padding: 25px;
+    }
+
+    .logo-circulo {
+        width: 75px;
+        height: 75px;
+        margin-bottom: 10px;
+    }
+
+    .logo-circulo span {
+        font-size: 40px;
+    }
+
+    .login-ilustracao h1 {
+        font-size: 27px;
+    }
+
+    .login-formulario {
+        padding: 35px 25px;
+    }
+}

@@ -1,0 +1,556 @@
+
+/* ================================
+   ESTILOS GERAIS DAS PÁGINAS
+================================ */
+
+.pagina-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.pagina-intro h2 {
+    font-size: 25px;
+    color: #365F78;
+    margin-bottom: 8px;
+}
+
+.pagina-intro p {
+    color: #82939D;
+    font-size: 14px;
+}
+
+/* ================================
+   CABEÇALHO E BOAS-VINDAS
+================================ */
+
+.boas-vindas {
+    background: linear-gradient(120deg, #6E9BB5, #4A7D9C);
+    border-radius: 22px;
+    padding: 35px 40px;
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #FFFFFF;
+    margin-bottom: 35px;
+    overflow: hidden;
+    position: relative;
+}
+
+.boas-vindas-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.boas-vindas h2 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.boas-vindas p {
+    font-size: 14px;
+    max-width: 480px;
+    line-height: 1.7;
+    color: #F1F7FA;
+}
+
+.boas-vindas-imagem {
+    font-size: 100px;
+    margin-right: 25px;
+}
+
+/* ================================
+   TÍTULOS DAS SEÇÕES
+================================ */
+
+.secao-resumo,
+.secao-atalhos,
+.secao-agendamentos {
+    margin-bottom: 35px;
+}
+
+.titulo-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.titulo-secao h2 {
+    color: #365F78;
+    font-size: 21px;
+    margin-bottom: 6px;
+}
+
+.titulo-secao p {
+    color: #82939D;
+    font-size: 13px;
+}
+
+/* ================================
+   CARDS DE RESUMO
+================================ */
+
+.resumo-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card-resumo {
+    background: #FFFFFF;
+    border: 1px solid #E2EBEF;
+    border-radius: 18px;
+    padding: 23px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    box-shadow: 0 8px 25px rgba(63, 102, 125, 0.06);
+    transition: 0.2s;
+}
+
+.card-resumo:hover {
+    transform: translateY(-3px);
+}
+
+.card-resumo span {
+    display: block;
+    color: #82939D;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.card-resumo h3 {
+    color: #365F78;
+    font-size: 29px;
+}
+
+.card-resumo-icone {
+    width: 55px;
+    height: 55px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.card-resumo-icone.azul,
+.atalho-icone.azul {
+    background: #E5F1F7;
+}
+
+.card-resumo-icone.laranja,
+.atalho-icone.laranja {
+    background: #FFF0E1;
+}
+
+.card-resumo-icone.amarelo,
+.atalho-icone.amarelo {
+    background: #FFF8D9;
+}
+
+/* ================================
+   ACESSO RÁPIDO
+================================ */
+
+.atalhos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.atalho-card {
+    background: #FFFFFF;
+    border: 1px solid #E2EBEF;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 8px 25px rgba(63, 102, 125, 0.05);
+    transition: 0.2s;
+}
+
+.atalho-card:hover {
+    transform: translateY(-4px);
+    border-color: #B7D3E2;
+}
+
+.atalho-icone {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.atalho-card h3 {
+    color: #365F78;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.atalho-card p {
+    color: #82939D;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.atalho-seta {
+    margin-left: auto;
+    color: #6E9BB5;
+    font-size: 20px;
+}
+
+/* ================================
+   PRÓXIMOS AGENDAMENTOS
+================================ */
+
+.link-ver-todos {
+    color: #4A7D9C;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.link-ver-todos:hover {
+    text-decoration: underline;
+}
+
+.lista-agendamentos {
+    background: #FFFFFF;
+    border: 1px solid #E2EBEF;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(63, 102, 125, 0.05);
+}
+
+.mensagem-vazia {
+    color: #82939D;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+.agendamento-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    border-bottom: 1px solid #EDF2F5;
+    gap: 15px;
+}
+
+.agendamento-item:last-child {
+    border-bottom: none;
+}
+
+.agendamento-info h4 {
+    color: #365F78;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.agendamento-info p {
+    color: #82939D;
+    font-size: 12px;
+}
+
+.agendamento-data {
+    background: #EAF3F8;
+    color: #4A7D9C;
+    padding: 9px 13px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* ================================
+   RODAPÉ
+================================ */
+
+.rodape-pagina {
+    border-top: 1px solid #E2EBEF;
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #82939D;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* ================================
+   FORMULÁRIOS
+================================ */
+
+.painel-formulario,
+.painel-listagem {
+    background: #FFFFFF;
+    border: 1px solid #E2EBEF;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(63, 102, 125, 0.05);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.campo-completo {
+    grid-column: 1 / -1;
+}
+
+.form-grid .campo label {
+    display: block;
+    color: #365F78;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-grid .campo input,
+.form-grid .campo select,
+.form-grid .campo textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #DCE7EC;
+    border-radius: 11px;
+    background: #FAFCFD;
+    color: #405B6B;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-grid .campo input:focus,
+.form-grid .campo select:focus,
+.form-grid .campo textarea:focus {
+    border-color: #6E9BB5;
+    box-shadow: 0 0 0 3px rgba(110, 155, 181, 0.12);
+}
+
+.form-grid .campo textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.acoes-formulario {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.botao-secundario {
+    background: #EDF3F6;
+    color: #4A7D9C;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ================================
+   LISTAGEM E TABELAS
+================================ */
+
+.contador {
+    color: #82939D;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.busca-campo {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px 15px;
+    border: 1px solid #DCE7EC;
+    border-radius: 11px;
+    outline: none;
+    margin-bottom: 18px;
+}
+
+.busca-campo:focus {
+    border-color: #6E9BB5;
+}
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabela-responsiva table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.tabela-responsiva th {
+    background: #EDF5F9;
+    color: #365F78;
+    padding: 15px;
+    text-align: left;
+    font-size: 12px;
+}
+
+.tabela-responsiva td {
+    padding: 15px;
+    border-bottom: 1px solid #EDF2F5;
+    color: #526C7B;
+    font-size: 13px;
+}
+
+.tabela-responsiva tbody tr:hover {
+    background: #FAFCFD;
+}
+
+.tabela-responsiva tbody tr td[colspan] {
+    text-align: center;
+    padding: 30px;
+    color: #82939D;
+}
+
+.acoes-tabela {
+    display: flex;
+    gap: 8px;
+}
+
+.botao-editar,
+.botao-excluir {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 11px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.botao-editar {
+    background: #E5F1F7;
+    color: #4A7D9C;
+}
+
+.botao-excluir {
+    background: #FFF0E9;
+    color: #D9794B;
+}
+
+/* ================================
+   AGENDAMENTOS
+================================ */
+
+.filtros-agendamento {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.filtros-agendamento .campo label {
+    display: block;
+    color: #365F78;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.filtros-agendamento .campo input,
+.filtros-agendamento .campo select {
+    padding: 11px;
+    border: 1px solid #DCE7EC;
+    border-radius: 10px;
+    outline: none;
+}
+
+.status-agendamento {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #FFF8D9;
+    color: #927A20;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.status-agendamento.confirmado {
+    background: #E5F4E7;
+    color: #4D8B58;
+}
+
+.status-agendamento.cancelado {
+    background: #FFF0E9;
+    color: #C66B4C;
+}
+
+.status-agendamento.concluido {
+    background: #E5F1F7;
+    color: #4A7D9C;
+}
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+
+@media (max-width: 1000px) {
+    .resumo-cards,
+    .atalhos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .conteudo-principal {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .resumo-cards,
+    .atalhos-grid,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .boas-vindas {
+        padding: 25px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 23px;
+    }
+
+    .boas-vindas-imagem {
+        font-size: 60px;
+        margin-right: 0;
+    }
+
+    .usuario-topo {
+        display: none;
+    }
+
+    .rodape-pagina {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .campo-completo {
+        grid-column: auto;
+    }
+}

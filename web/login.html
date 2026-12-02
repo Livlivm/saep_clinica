@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BABYDOG | Login</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-body">
+
+    <main class="login-container">
+        <section class="login-ilustracao">
+            <div class="logo-circulo">
+                <span>🐶</span>
+            </div>
+
+            <h1>BABYDOG</h1>
+            <p>Cuidando de quem faz parte da sua família.</p>
+
+            <div class="login-detalhe detalhe-um"></div>
+            <div class="login-detalhe detalhe-dois"></div>
+        </section>
+
+        <section class="login-formulario">
+            <div class="login-titulo">
+                <span class="texto-pequeno">BEM-VINDO DE VOLTA!</span>
+                <h2>Faça seu login</h2>
+                <p>Entre na sua conta para continuar.</p>
+            </div>
+
+            <form id="formLogin">
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input
+                        type="password"
+                        id="senha"
+                        placeholder="Digite sua senha"
+                        required
+                    >
+                </div>
+
+                <p id="mensagemLogin" class="mensagem"></p>
+
+                <button type="submit" class="botao-principal" id="botaoLogin">
+                    Entrar na minha conta
+                </button>
+            </form>
+
+            <p class="login-rodape">BABYDOG • Cuidado e carinho em cada detalhe</p>
+        </section>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

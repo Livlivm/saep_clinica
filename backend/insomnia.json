@@ -1,0 +1,355 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-12-02T11:50:47.853Z",
+  "__export_source": "backend-aula",
+  "resources": [
+    {
+      "_id": "wrk_backend",
+      "_type": "workspace",
+      "name": "Backend Aula"
+    },
+    {
+      "_id": "fld_backend",
+      "_type": "request_group",
+      "parentId": "wrk_backend",
+      "name": "backend"
+    },
+    {
+      "_id": "fld_Usuario",
+      "_type": "request_group",
+      "parentId": "fld_backend",
+      "name": "Usuario"
+    },
+    {
+      "_id": "req_Usuario_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_Usuario",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/usuario/listar"
+    },
+    {
+      "_id": "req_Usuario_GET_ID",
+      "_type": "request",
+      "parentId": "fld_Usuario",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/usuario/buscar/:id"
+    },
+    {
+      "_id": "req_Usuario_POST",
+      "_type": "request",
+      "parentId": "fld_Usuario",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/usuario/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_usuario\": 0,\n  \"nome\": \"string\",\n  \"email\": \"string\",\n  \"senha\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.851Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Usuario_PUT",
+      "_type": "request",
+      "parentId": "fld_Usuario",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/usuario/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_usuario\": 0,\n  \"nome\": \"string\",\n  \"email\": \"string\",\n  \"senha\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.851Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Usuario_DELETE",
+      "_type": "request",
+      "parentId": "fld_Usuario",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/usuario/excluir/:id"
+    },
+    {
+      "_id": "fld_Tutor",
+      "_type": "request_group",
+      "parentId": "fld_backend",
+      "name": "Tutor"
+    },
+    {
+      "_id": "req_Tutor_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_Tutor",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/tutor/listar"
+    },
+    {
+      "_id": "req_Tutor_GET_ID",
+      "_type": "request",
+      "parentId": "fld_Tutor",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/tutor/buscar/:id"
+    },
+    {
+      "_id": "req_Tutor_POST",
+      "_type": "request",
+      "parentId": "fld_Tutor",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/tutor/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_tutor\": 0,\n  \"nome\": \"string\",\n  \"cpf_criptografado\": \"string\",\n  \"cpf_indice\": \"string\",\n  \"email\": \"string\",\n  \"telefone\": \"string\",\n  \"endereco\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.853Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Tutor_PUT",
+      "_type": "request",
+      "parentId": "fld_Tutor",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/tutor/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_tutor\": 0,\n  \"nome\": \"string\",\n  \"cpf_criptografado\": \"string\",\n  \"cpf_indice\": \"string\",\n  \"email\": \"string\",\n  \"telefone\": \"string\",\n  \"endereco\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.853Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Tutor_DELETE",
+      "_type": "request",
+      "parentId": "fld_Tutor",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/tutor/excluir/:id"
+    },
+    {
+      "_id": "fld_Pet",
+      "_type": "request_group",
+      "parentId": "fld_backend",
+      "name": "Pet"
+    },
+    {
+      "_id": "req_Pet_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_Pet",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/pet/listar"
+    },
+    {
+      "_id": "req_Pet_GET_ID",
+      "_type": "request",
+      "parentId": "fld_Pet",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/pet/buscar/:id"
+    },
+    {
+      "_id": "req_Pet_POST",
+      "_type": "request",
+      "parentId": "fld_Pet",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/pet/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_pet\": 0,\n  \"id_tutor\": 0,\n  \"nome\": \"string\",\n  \"especie\": \"string\",\n  \"raca\": \"string\",\n  \"sexo\": \"string\",\n  \"data_nascimento\": \"2026-12-02T11:50:47.853Z\",\n  \"observacoes\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.853Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Pet_PUT",
+      "_type": "request",
+      "parentId": "fld_Pet",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/pet/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_pet\": 0,\n  \"id_tutor\": 0,\n  \"nome\": \"string\",\n  \"especie\": \"string\",\n  \"raca\": \"string\",\n  \"sexo\": \"string\",\n  \"data_nascimento\": \"2026-12-02T11:50:47.853Z\",\n  \"observacoes\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.853Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Pet_DELETE",
+      "_type": "request",
+      "parentId": "fld_Pet",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/pet/excluir/:id"
+    },
+    {
+      "_id": "fld_Agendamento",
+      "_type": "request_group",
+      "parentId": "fld_backend",
+      "name": "Agendamento"
+    },
+    {
+      "_id": "req_Agendamento_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_Agendamento",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/agendamento/listar"
+    },
+    {
+      "_id": "req_Agendamento_GET_ID",
+      "_type": "request",
+      "parentId": "fld_Agendamento",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/agendamento/buscar/:id"
+    },
+    {
+      "_id": "req_Agendamento_POST",
+      "_type": "request",
+      "parentId": "fld_Agendamento",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/agendamento/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_agendamento\": 0,\n  \"id_pet\": 0,\n  \"data_hora\": \"2026-12-02T11:50:47.853Z\",\n  \"motivo\": \"string\",\n  \"status\": \"string\",\n  \"observacoes\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.853Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Agendamento_PUT",
+      "_type": "request",
+      "parentId": "fld_Agendamento",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/agendamento/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id_agendamento\": 0,\n  \"id_pet\": 0,\n  \"data_hora\": \"2026-12-02T11:50:47.853Z\",\n  \"motivo\": \"string\",\n  \"status\": \"string\",\n  \"observacoes\": \"string\",\n  \"data_cadastro\": \"2026-12-02T11:50:47.853Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Agendamento_DELETE",
+      "_type": "request",
+      "parentId": "fld_Agendamento",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/agendamento/excluir/:id"
+    }
+  ]
+}

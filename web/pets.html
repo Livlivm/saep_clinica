@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BABYDOG | Pets</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <aside class="menu-lateral">
+        <div class="logo-area">
+            <div class="logo-icone">🐶</div>
+            <div>
+                <h2>BABYDOG</h2>
+                <span>Clínica veterinária</span>
+            </div>
+        </div>
+
+        <nav class="menu-links">
+            <a href="inicio.html"><span>⌂</span> Início</a>
+            <a href="tutores.html"><span>♙</span> Tutores</a>
+            <a href="pets.html" class="ativo"><span>🐾</span> Pets</a>
+            <a href="agendamentos.html"><span>▣</span> Agendamentos</a>
+        </nav>
+
+        <div class="menu-rodape">
+            <button id="botaoSair" class="botao-sair">↪ Sair da conta</button>
+        </div>
+    </aside>
+
+    <main class="conteudo-principal">
+        <header class="topo-pagina">
+            <div>
+                <span class="texto-pequeno">GERENCIAMENTO</span>
+                <h1>Pets</h1>
+            </div>
+            <div class="usuario-topo">
+                <div class="avatar-usuario">🐶</div>
+                <div>
+                    <strong id="nomeUsuario">Usuário</strong>
+                    <span>Administrador</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="pagina-intro">
+            <div>
+                <h2>Nossos amiguinhos</h2>
+                <p>Cadastre os animais e associe cada um ao seu tutor.</p>
+            </div>
+            <div class="intro-emoji">🐕🐈</div>
+        </section>
+
+        <section class="painel-formulario">
+            <div class="titulo-secao">
+                <div>
+                    <h2 id="tituloFormularioPet">Cadastrar novo pet</h2>
+                    <p>Informe os dados do animal.</p>
+                </div>
+            </div>
+
+            <form id="formPet">
+                <input type="hidden" id="idPet">
+
+                <div class="form-grid">
+                    <div class="campo">
+                        <label for="nomePet">Nome do pet *</label>
+                        <input type="text" id="nomePet" required placeholder="Nome do animal">
+                    </div>
+
+                    <div class="campo">
+                        <label for="idTutorPet">Tutor responsável *</label>
+                        <select id="idTutorPet" required>
+                            <option value="">Selecione um tutor</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="especie">Espécie *</label>
+                        <select id="especie" required>
+                            <option value="">Selecione</option>
+                            <option value="Cachorro">Cachorro</option>
+                            <option value="Gato">Gato</option>
+                            <option value="Ave">Ave</option>
+                            <option value="Roedor">Roedor</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="raca">Raça</label>
+                        <input type="text" id="raca" placeholder="Raça do animal">
+                    </div>
+
+                    <div class="campo">
+                        <label for="sexo">Sexo *</label>
+                        <select id="sexo" required>
+                            <option value="">Selecione</option>
+                            <option value="Macho">Macho</option>
+                            <option value="Fêmea">Fêmea</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="dataNascimento">Data de nascimento</label>
+                        <input type="date" id="dataNascimento">
+                    </div>
+
+                    <div class="campo campo-completo">
+                        <label for="observacoes">Observações</label>
+                        <textarea id="observacoes" rows="3" placeholder="Informações importantes sobre o pet"></textarea>
+                    </div>
+                </div>
+
+                <p id="mensagemPet" class="mensagem"></p>
+
+                <div class="acoes-formulario">
+                    <button type="button" id="cancelarEdicaoPet" class="botao-secundario" hidden>Cancelar</button>
+                    <button type="submit" class="botao-principal" id="botaoSalvarPet">Cadastrar pet</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="painel-listagem">
+            <div class="titulo-secao">
+                <div>
+                    <h2>Pets cadastrados</h2>
+                    <p>Consulte os animais registrados na clínica.</p>
+                </div>
+                <span class="contador" id="contadorPets">0 pets</span>
+            </div>
+
+            <div class="campo busca-campo">
+                <input type="search" id="buscaPet" placeholder="Pesquisar pet ou tutor...">
+            </div>
+
+            <div class="tabela-responsiva">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pet</th>
+                            <th>Espécie</th>
+                            <th>Raça</th>
+                            <th>Sexo</th>
+                            <th>Tutor</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listaPets">
+                        <tr><td colspan="6">Carregando pets...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/pets.js"></script>
+</body>
+</html>
